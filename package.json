@@ -10,8 +10,26 @@
   "type": "module",
   "private": true,
   "packageManager": "pnpm@12.28.0",
+
+  	"sideEffects": false,
+
+	"main": "./build/cm.js",
+	"types": "./build/cm.d.ts",
+	"exports": {
+		".": {
+			"types": "./build/cm.d.ts",
+			"default": "./build/cm.js"
+		},
+		"./package.json": "./package.json"
+	},
+
+	"files": [
+		"build"
+	],
   "scripts": {
-	  "build": "tsc"
+    "build": "tsc",
+    "test": "vitest run",
+    "test:watch": "vitest"
   },
   "bugs": {
     "url": "https://github.com/nasserkari/cm/issues"
