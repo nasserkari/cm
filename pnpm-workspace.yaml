@@ -1,0 +1,14 @@
+# Install behavior
+saveExact: true
+
+# Build scripts
+strictDepBuilds: true
+
+# Verification
+verifyDepsBeforeRun: error
+
+# Supply chain protection
+trustPolicy: no-downgrade
+blockExoticSubdeps: true
+minimumReleaseAge: 10080
+minimumReleaseAgeStrict: true
