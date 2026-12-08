@@ -1,0 +1,5 @@
+# Line endings
+* text=auto eol=lf
+
+# Lockfile
+pnpm-lock.yaml linguist-generated
