@@ -19,5 +19,8 @@
   "repository": {
     "type": "git",
     "url": "git+https://github.com/nasserkari/cm.git"
+  },
+  "devDependencies": {
+    "typescript": "7.0.2"
   }
 }
