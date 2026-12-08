@@ -11,7 +11,7 @@
   "private": true,
   "packageManager": "pnpm@12.28.0",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+	  "build": "tsc"
   },
   "bugs": {
     "url": "https://github.com/nasserkari/cm/issues"
