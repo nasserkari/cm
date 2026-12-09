@@ -20,6 +20,10 @@
 			"types": "./build/cm.d.ts",
 			"default": "./build/cm.js"
 		},
+    "./lite": {
+			"types": "./build/lite.d.ts",
+			"default": "./build/lite.js"
+		},
 		"./package.json": "./package.json"
 	},
 
